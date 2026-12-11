@@ -4,4 +4,6 @@
 
 hi !! i'm Marian. there's more information on my strawpage.
 
+i'm a big lalaloopsy fan, along with a handful of horror games.
+
 ✦•······················•✦•······················•✦
