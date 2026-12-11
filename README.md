@@ -1,1 +1,7 @@
 <img width="2462" height="1379" alt="Untitled16_20261211093721 (1)" src="https://github.com/user-attachments/assets/1d222ad7-ebb9-4a07-8021-014d76e2388e" />
+
+✦•······················•✦•······················•✦
+
+hi !! i'm Marian. there's more information on my strawpage.
+
+✦•······················•✦•······················•✦
