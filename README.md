@@ -6,4 +6,8 @@ hi !! i'm Marian. there's more information on my strawpage.
 
 i'm a big lalaloopsy fan, along with a handful of horror games.
 
+really big moth lover,,,,,,my favorite is lobobunaea christyi.
+
+some of my favorite animals are barn owls, ermines, sables, and other critters
+
 ✦•······················•✦•······················•✦
