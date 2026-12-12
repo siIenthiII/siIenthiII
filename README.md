@@ -1,8 +1,6 @@
 <p align="center"><img width="50" height="50" alt="button" src="https://github.com/user-attachments/assets/dca9d51e-df02-4bd0-9536-882f723f44eb" />
 <img width="2462" height="1379" alt="Untitled16_20261211093721 (1)" src="https://github.com/user-attachments/assets/1d222ad7-ebb9-4a07-8021-014d76e2388e" />
 
-<p align="center"><img width="50" height="50" alt="button" src="https://github.com/user-attachments/assets/dca9d51e-df02-4bd0-9536-882f723f44eb" />
-
 <img width="2462" height="100" alt="80adaa1e" src="https://github.com/user-attachments/assets/8997b830-2e35-439b-bcc7-5c117fe85b8a" />
 
 <p align="center">✦•······················•✦•······················•✦
