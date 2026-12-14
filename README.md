@@ -23,6 +23,14 @@
 
 <p align="center">✦•······················•✦•······················•✦
 
+<div align="center">
+<details>
+<summary>nominations !!</summary>
+<p align=center><img width="241" height="78" alt="Screenshot 2026-12-12 9 50 20 AM" src="https://github.com/user-attachments/assets/0d27efd9-4a02-48c8-8c04-b2c1f50e43d2" />
+
+<p align=center><img width="458" height="20" alt="Screenshot 2026-12-13 7 11 17 PM" src="https://github.com/user-attachments/assets/86d42abc-9eb6-4f8f-ae32-5761162a7d28" />
+</div>
+
 
 <p align="center"><img width="70" height="100" alt="tumblr_071fb86da2821b6eddf1cbda89277b39_53fa62a7_250" src="https://github.com/user-attachments/assets/45878f69-b558-4365-a1d1-89c1a1ac7939" />
 
@@ -36,6 +44,6 @@
 
 <p align="center"><img width="50" height="50" alt="button" src="https://github.com/user-attachments/assets/dca9d51e-df02-4bd0-9536-882f723f44eb" />
 
-<p align="center"><img width="400" height="250" alt="Untitled20_20261212013055" src="https://github.com/user-attachments/assets/1d3f259c-1b43-4b9b-99d8-3ca4ebb4defe" />
+<p align=center><img width="200" height="200" alt="Untitled22_20261212225425" src="https://github.com/user-attachments/assets/5bbb5bf1-9f4a-49b2-a804-236c72dcd17d" /><img width="400" height="250" alt="Untitled20_20261212013055" src="https://github.com/user-attachments/assets/1d3f259c-1b43-4b9b-99d8-3ca4ebb4defe" /><img width="200" height="200" alt="Untitled22_20261212225425" src="https://github.com/user-attachments/assets/5bbb5bf1-9f4a-49b2-a804-236c72dcd17d" />
 <p align="center"><img width="1200" height="60" alt="laceee" src="https://github.com/user-attachments/assets/9d1c6873-9260-4d66-b73c-ead3e48faa0c" />
 <p align="center"><img width="1200" height="416" alt="last" src="https://github.com/user-attachments/assets/607a892b-5333-4025-9ba5-cd5aebec31a9" />
