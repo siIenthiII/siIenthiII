@@ -3,6 +3,13 @@
 
 <img width="2462" height="100" alt="80adaa1e" src="https://github.com/user-attachments/assets/8997b830-2e35-439b-bcc7-5c117fe85b8a" />
 
+<div align="center">
+<details>
+<summary>byi !!</summary>
+i'm extremely quiet and anxious, so if I don't talk a lot/am dry, please don't take it personally :-(
+</div>
+
+
 <p align="center">✦•······················•✦•······················•✦
 
 <p align="center"><img width="99" height="56" alt="da549af8" src="https://github.com/user-attachments/assets/d0436735-c312-4c50-a616-2e388b451f04" />
