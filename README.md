@@ -1,4 +1,5 @@
 <p align=center><img alt="tumblr_20875ffa30af507ad0c20536df037c63_2c62f106_540" src="https://github.com/user-attachments/assets/5669e18a-ed8b-425c-ab32-79cd5289612e" />
+<p align=center><img src="https://readme-typing-svg.demolab.com?font=Mountains+of+Christmas&size=30&pause=1000&color=F7F7F7&center=true&vCenter=true&width=200&lines=+I'm+really+happy+%3A%29" alt="Typing SVG" /></a>
 <img width="1198" height="714" alt="mallo" src="https://github.com/user-attachments/assets/82b06a34-1f14-47f7-b67a-8930acfa5101" />
 <img alt="746637399-4e14bf55-993a-4226-b057-aa462e6e7961" src="https://github.com/user-attachments/assets/fc05f6f4-6792-448c-a02b-cfe0cadbd17f" />
 
