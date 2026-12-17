@@ -1,7 +1,6 @@
-<p align="center"><img width="50" height="50" alt="button" src="https://github.com/user-attachments/assets/dca9d51e-df02-4bd0-9536-882f723f44eb" />
-<img width="2462" height="1379" alt="Untitled16_20261211093721 (1)" src="https://github.com/user-attachments/assets/1d222ad7-ebb9-4a07-8021-014d76e2388e" />
-
-<img width="2462" height="100" alt="80adaa1e" src="https://github.com/user-attachments/assets/8997b830-2e35-439b-bcc7-5c117fe85b8a" />
+<p align=center><img alt="tumblr_20875ffa30af507ad0c20536df037c63_2c62f106_540" src="https://github.com/user-attachments/assets/5669e18a-ed8b-425c-ab32-79cd5289612e" />
+<img width="1198" height="714" alt="mallo" src="https://github.com/user-attachments/assets/82b06a34-1f14-47f7-b67a-8930acfa5101" />
+<img alt="746637399-4e14bf55-993a-4226-b057-aa462e6e7961" src="https://github.com/user-attachments/assets/fc05f6f4-6792-448c-a02b-cfe0cadbd17f" />
 
 <div align="center">
 <details>
@@ -58,4 +57,4 @@ i'm extremely quiet and anxious, so if I don't talk a lot/am dry, please don't t
 
 <p align=center><img width="200" height="200" alt="Untitled22_20261212225425" src="https://github.com/user-attachments/assets/5bbb5bf1-9f4a-49b2-a804-236c72dcd17d" /><img width="400" height="250" alt="Untitled20_20261212013055" src="https://github.com/user-attachments/assets/1d3f259c-1b43-4b9b-99d8-3ca4ebb4defe" /><img width="200" height="200" alt="Untitled22_20261212225425" src="https://github.com/user-attachments/assets/5bbb5bf1-9f4a-49b2-a804-236c72dcd17d" />
 <p align="center"><img width="1200" height="60" alt="laceee" src="https://github.com/user-attachments/assets/9d1c6873-9260-4d66-b73c-ead3e48faa0c" />
-<p align="center"><img width="1200" height="416" alt="last" src="https://github.com/user-attachments/assets/607a892b-5333-4025-9ba5-cd5aebec31a9" />
+<img alt="739515282-607a892b-5333-4025-9ba5-cd5aebec31a9" src="https://github.com/user-attachments/assets/d2c515aa-e04d-4af4-bba7-25746062fcb1" />
