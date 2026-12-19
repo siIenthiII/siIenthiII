@@ -46,7 +46,7 @@ i'm extremely quiet and anxious, so if I don't talk a lot/am dry, please don't t
 
 <p align=center><img width="392" height="36" alt="Screenshot 2026-12-19 5 12 34 AM" src="https://github.com/user-attachments/assets/0bf04725-6d73-43ad-8fc2-f7bd3ad92be2" />
 
-<img width="420" height="30" alt="Screenshot 2026-12-18 5 03 32 PM" src="https://github.com/user-attachments/assets/9e5bc000-b6b4-4502-b868-e11b53fed4bc" />
+<p align=center><img width="420" height="30" alt="Screenshot 2026-12-18 5 03 32 PM" src="https://github.com/user-attachments/assets/9e5bc000-b6b4-4502-b868-e11b53fed4bc" />
 </div>
 
 
