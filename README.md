@@ -33,7 +33,7 @@ i'm extremely quiet and anxious, so if I don't talk a lot/am dry, please don't t
 <div align="center">
 <details>
 <summary>nominations !!</summary>
-<p align=center> @pt-fandom , @THE-TEMPIST , @Bunny-town , @pt-everypony , @pt-fashion <3 thank you so much !
+<p align=center> @pt-fandom , @THE-TEMPIST , @Bunny-town , @pt-everypony , @pt-fashion , @pt-ship-nominations @Knox-Event <3 thank you so much !
 <p align=center><img width="241" height="78" alt="Screenshot 2026-12-12 9 50 20 AM" src="https://github.com/user-attachments/assets/0d27efd9-4a02-48c8-8c04-b2c1f50e43d2" />
 
 <p align=center><img width="458" height="20" alt="Screenshot 2026-12-13 7 11 17 PM" src="https://github.com/user-attachments/assets/86d42abc-9eb6-4f8f-ae32-5761162a7d28" />
@@ -43,6 +43,10 @@ i'm extremely quiet and anxious, so if I don't talk a lot/am dry, please don't t
 <p align=center><img width="372" height="45" alt="Screenshot 2026-12-13 11 14 46 PM" src="https://github.com/user-attachments/assets/d7529c4c-452a-418e-8d30-4a55898a2a1c" />
 
 <p align=center><img width="338" height="25" alt="Screenshot 2026-12-17 3 30 17 PM" src="https://github.com/user-attachments/assets/9ab91627-7c12-40fb-b70d-30fb67cc1be5" />
+
+<p align=center><img width="392" height="36" alt="Screenshot 2026-12-19 5 12 34 AM" src="https://github.com/user-attachments/assets/0bf04725-6d73-43ad-8fc2-f7bd3ad92be2" />
+
+<img width="420" height="30" alt="Screenshot 2026-12-18 5 03 32 PM" src="https://github.com/user-attachments/assets/9e5bc000-b6b4-4502-b868-e11b53fed4bc" />
 </div>
 
 
