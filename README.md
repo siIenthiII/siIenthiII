@@ -33,7 +33,10 @@ i'm extremely quiet and anxious, so if I don't talk a lot/am dry, please don't t
 <div align="center">
 <details>
 <summary>nominations !!</summary>
-<p align=center> @pt-fandom , @THE-TEMPIST , @Bunny-town , @pt-everypony , @pt-fashion , @pt-ship-nominations @Knox-Event <3 thank you so much !
+<p align=center> @PT-OF-CHRISTMAS , @pt-fandom , @THE-TEMPIST , @Bunny-town , @pt-everypony , @pt-fashion , @pt-ship-nominations @Knox-Event <3 thank you so much !
+
+<p align=center><img width="232" height="24" alt="Screenshot 2026-12-19 6 32 38 PM" src="https://github.com/user-attachments/assets/3459dcbf-e0d5-4823-aa38-f15750f1ed40" />
+
 <p align=center><img width="241" height="78" alt="Screenshot 2026-12-12 9 50 20 AM" src="https://github.com/user-attachments/assets/0d27efd9-4a02-48c8-8c04-b2c1f50e43d2" />
 
 <p align=center><img width="458" height="20" alt="Screenshot 2026-12-13 7 11 17 PM" src="https://github.com/user-attachments/assets/86d42abc-9eb6-4f8f-ae32-5761162a7d28" />
